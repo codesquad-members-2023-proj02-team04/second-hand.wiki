@@ -3,6 +3,7 @@
 ### BE
 
 ### FE
+[FE Branch Role](https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/FE-Branch-Role)
 
 ### iOS
 
