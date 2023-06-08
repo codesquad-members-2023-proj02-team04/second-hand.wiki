@@ -9,6 +9,7 @@
 <li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/FE-Component-Structure">FE Component Structure</a></li>
 <li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/FE-Retrospective-Report">FE Retrospective Report</a></li>
 </ul>
+
 ### iOS
 
 ## 🎙️ 모닝 스크럼
