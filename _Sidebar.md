@@ -1,6 +1,7 @@
 ## 📂 DOCS
 
 ### BE
+[API 명세서](https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### FE
 <ul>
