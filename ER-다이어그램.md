@@ -1,5 +1,5 @@
 
-![image](https://github.com/codesquad-members-2023-proj02-team04/second-hand/assets/95615105/572d5cb0-0ae7-4956-ae27-a93cc26e3e15)
+![image](https://github.com/codesquad-members-2023-proj02-team04/second-hand/assets/95615105/d06033c8-6ee1-4963-ac44-df6408dac885)
 
 -------
 
