@@ -2,7 +2,7 @@
 
 ### BE
 - [API 명세서](https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [ER 다이어그램](https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/ERD-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [ER 다이어그램](https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/ER-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 
 ### FE
 <ul>
