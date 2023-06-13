@@ -27,6 +27,13 @@
 </ul>
 </details>
 
+<summary>1주차</summary>
+<ul>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-12%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">2023년 6월 12일 월요일</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-12%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">2023년 6월 13일 화요일</a></li>
+</ul>
+</details>
+
 ## 👨‍👩‍👧‍👦 팀 주간 회고록
 <li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차 회고록</a></li>
 
