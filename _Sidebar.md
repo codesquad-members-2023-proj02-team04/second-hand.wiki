@@ -51,7 +51,7 @@
 
 ## 👨‍👩‍👧‍👦 팀 주간 회고록
 <li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차 회고록</a></li>
-<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차 회고록</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">2주차 회고록</a></li>
 
 
 ## 🎬 기능 데모
