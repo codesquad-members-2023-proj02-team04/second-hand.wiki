@@ -41,8 +41,19 @@
 <details>
 <summary>3주차</summary>
 <ul>
-<li><a href="">2023년 6월 19일 월요일</a></li>
-<li><a href="">2023년 6월 20일 화요일</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-19%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">2023년 6월 19일 월요일</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-20%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC">2023년 6월 20일 화요일</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-21%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC">2023년 6월 21일 수요일</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-22%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC">2023년 6월 22일 목요일</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-23%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC">2023년 6월 23일 금요일</a></li>
+</ul>
+</details>
+
+<details>
+<summary>4주차</summary>
+<ul>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-26%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">2023년 6월 19일 월요일</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/2023%EB%85%84-6%EC%9B%94-27%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC">2023년 6월 20일 화요일</a></li>
 <li><a href="">2023년 6월 21일 수요일</a></li>
 <li><a href="">2023년 6월 22일 목요일</a></li>
 <li><a href="">2023년 6월 23일 금요일</a></li>
