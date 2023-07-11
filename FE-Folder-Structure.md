@@ -35,14 +35,14 @@
 
 ```
 📦 src
-├─ components
-├─ page
-├─ hooks
 ├─ assets
+├─ components
 ├─ constants
-├─ utils
+├─ hooks
+├─ pages
+├─ styles
 ├─ types
-└─ styles
+└─ utils
 
 ```
 
