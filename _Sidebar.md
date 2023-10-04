@@ -9,6 +9,7 @@
 <li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/FE-Branch-Role">FE Branch Role</a></li>
 <li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/FE-Coding-Convention">FE Coding Convention</a></li>
 <li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/FE-Folder-Structure">FE Folder Structure</a></li>
+<li><a href="https://github.com/codesquad-members-2023-proj02-team04/second-hand/wiki/FE-Architecture">FE Architecture</a></li>
 </ul>
 
 
